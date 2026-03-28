@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unblocked Games</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🎮 Unblocked Games</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search games...">
+            </div>
+        </div>
+    </header>
+
+    <nav class="category-nav">
+        <button class="category-btn active" data-category="all">All Games</button>
+        <button class="category-btn" data-category="action">Action</button>
+        <button class="category-btn" data-category="puzzle">Puzzle</button>
+        <button class="category-btn" data-category="sports">Sports</button>
+        <button class="category-btn" data-category="racing">Racing</button>
+        <button class="category-btn" data-category="arcade">Arcade</button>
+    </nav>
+
+    <main>
+        <div id="gameGrid" class="game-grid"></div>
+    </main>
+
+    <div id="gameModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Game Title</h2>
+                <button class="close-btn" id="closeModal">&times;</button>
+            </div>
+            <div class="game-container">
+                <iframe id="gameFrame" src="" allowfullscreen></iframe>
+            </div>
+            <div class="modal-footer">
+                <button id="fullscreenBtn">⛶ Fullscreen</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Play responsibly. Games are for entertainment during free time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
